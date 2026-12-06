@@ -1,0 +1,89 @@
+/* Author: Anissa Hinojosa
+   Date: 12/05/2026
+   Description: Navigation stylesheet for Zoelly Prints */
+
+nav {
+    background: linear-gradient(to right, #38264D, #65376F, #38264D);
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    padding: 0.4em 0;
+}
+
+nav li {
+    position: relative;
+}
+
+nav a {
+    display: block;
+    padding: 0.8em 1.5em;
+    color: white;
+    text-decoration: none;
+}
+
+
+nav a:hover,
+nav a.current {
+    background: linear-gradient(to right, #D98BC5, #E8B5DC);
+    color: #38264D;
+    border-radius: 25px;
+}
+
+/* Dropdown menu */
+nav ul ul {
+    display: none;
+    position: absolute;
+    background-color: #38264D;
+    min-width: 180px;
+    z-index: 10;
+    border-radius: 12px;
+    white-space: nowrap;
+    padding: 0.4em;
+}
+
+nav li:hover > ul,
+nav li:focus-within > ul {
+    display: block;
+}
+nav li:has(> ul) > a::after {
+    content: " \2304";
+    margin-left: 0.3em;
+}
+
+/* Hide mobile menu on desktop */
+#menu-toggle,
+#menu-button {
+    display: none;
+}
+/* Mobile Navigation */
+@media screen and (max-width: 767px) {
+    #menu-button {
+        display: block;
+        color: white;
+        font-size: 1.5em;
+        padding: 0.5em 1em;
+        cursor: pointer;
+    }
+
+    nav > ul {
+        display: none;
+        flex-direction: column;
+    }
+
+    #menu-toggle:checked ~ ul {
+        display: flex;
+    }
+
+    nav ul ul {
+        position: static;
+        padding-left: 1em;
+    }
+
+    nav a {
+        text-align: left;
+    }
+}

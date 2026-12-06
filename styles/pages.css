@@ -1,0 +1,688 @@
+/* Author: Anissa Hinojosa
+   Date: 12/05/2026
+   Description: Individual page styles for Zoelly Prints */
+
+/* Homepage welcome banner */
+.hero {
+    background-image: linear-gradient(
+        120deg,
+        rgba(216, 185, 242, 0.75),
+        rgba(245, 217, 237, 0.75),
+        rgba(232, 223, 245, 0.75)
+    ), url("../images/hp_background.png");
+    background-size: cover, 500px;
+    background-position: center;
+    text-align: center;
+    padding: 3em 2em;
+    border-radius: 25px;
+    margin-bottom: 2em;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero-text {
+    flex: 1;
+}
+
+.hero-images {
+    flex: 1;
+}
+
+.hero-images img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
+
+.hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.5em;
+    font-style: italic;
+    margin-bottom: 0.3em;
+}
+.featured h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2em;
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 1em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+}
+.featured h2::before,
+.featured h2::after {
+    content: "\2726";
+    color: #B78ACB;
+    flex: 1;
+    background: linear-gradient(#B78ACB, #B78ACB)
+                center / 100% 1px no-repeat;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 1.5em;
+}
+
+.shop-button {
+    display: inline-block;
+    background: linear-gradient(to right, #963D85, #C65BA5);
+    color: white;
+    padding: 0.8em 2.5em;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.shop-button:hover {
+    background: linear-gradient(to right, #65376F, #963D85);
+}
+/* Featured Creations */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5em;
+}
+
+.product-grid article {
+    background-color: white;
+    border: 1px solid #E8DFF5;
+    border-radius: 20px;
+    padding: 1em;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(56, 38, 77, 0.15);
+}
+.product-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+.product-grid h3 {
+    margin-top: 0.5em;
+}
+.price {
+    color: #963D85;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 0.5em 0;
+}
+
+.product-button {
+    display: inline-block;
+    background: linear-gradient(to right, #963D85, #C65BA5);
+    color: white;
+    padding: 0.6em 1.5em;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 0.5em;
+}
+
+.product-button:hover {
+    background: linear-gradient(to right, #65376F, #963D85);
+}
+/* Shop Page */
+.shop-heading {
+    background: linear-gradient(to right, #D8B9F2, #F5D9ED);
+    text-align: center;
+    padding: 2em 1em;
+    border-radius: 20px;
+    margin-bottom: 2em;
+}
+
+.shop-heading h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.5em;
+    font-style: italic;
+    margin-bottom: 0.3em;
+}
+
+.shop-heading p {
+    font-size: 1.2em;
+}
+.shop-products img {
+    height: 220px;
+}
+.shop-products h3 {
+    min-height: 3.2em;
+}
+.shop-layout {
+    display: grid;
+    grid-template-columns: 25% 1fr;
+    gap: 1.5em;
+    align-items: start;
+}
+.shop-categories {
+    background-color: #F0E5F6;
+    border: 1px solid #E8DFF5;
+    border-radius: 15px;
+    padding: 1.2em;
+}
+
+.shop-categories h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #65376F;
+    margin-bottom: 0.8em;
+}
+
+.shop-categories ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.shop-categories li {
+    margin-bottom: 0.8em;
+}
+.shop-categories a {
+    display: block;
+    color: #65376F;
+    text-decoration: none;
+    padding: 0.5em;
+    border-radius: 10px;
+}
+
+.shop-categories a:hover,
+.shop-categories a.current {
+    background-color: #DBB7E7;
+    color: #38264D;
+}
+/* Individual Product Pages */
+.breadcrumbs {
+    font-size: 0.85em;
+    margin-bottom: 1.5em;
+}
+
+.breadcrumbs a {
+    color: #65376F;
+    text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+    color: #963D85;
+    text-decoration: underline;
+}
+.product-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+    margin-bottom: 2em;
+    align-items: start;
+}
+
+.product-image {
+    background-color: white;
+    border: 1px solid #E8DFF5;
+    border-radius: 20px;
+    padding: 1.5em;
+    text-align: center;
+}
+
+.product-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+.product-info h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2em;
+    color: #38264D;
+    margin-bottom: 0.5em;
+}
+.product-info p {
+    margin-bottom: 1em;
+}
+
+.reviews {
+    font-size: 0.85em;
+    color: #79518F;
+}
+.product-form label {
+    font-weight: bold;
+    color: #65376F;
+}
+
+.product-form select,
+.product-form input {
+    font-size: 1em;
+    padding: 0.5em;
+    border: 1px solid #DBB7E7;
+    border-radius: 8px;
+    background-color: white;
+    color: #38264D;
+    margin-right: 1em;
+}
+
+.product-form input {
+    width: 60px;
+}
+
+.product-actions {
+    margin-top: 1.5em;
+}
+.product-actions .product-button {
+    border: none;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.wishlist-button {
+    background-color: #F0E5F6;
+    color: #65376F;
+    border: 1px solid #DBB7E7;
+    border-radius: 25px;
+    padding: 0.6em 1.5em;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.wishlist-button:hover {
+    background-color: #DBB7E7;
+}
+.product-specifications {
+    margin-bottom: 2em;
+}
+
+.product-specifications h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #65376F;
+    background-color: #E8DFF5;
+    padding: 0.8em;
+    border-radius: 10px 10px 0 0;
+    text-align: center;
+}
+
+.product-specifications table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.product-specifications th,
+.product-specifications td {
+    border: 1px solid #DBB7E7;
+    padding: 0.8em;
+    text-align: left;
+}
+
+.product-specifications th {
+    width: 35%;
+    background-color: #F0E5F6;
+    color: #65376F;
+}
+/* About Us Page */
+.about-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+    align-items: center;
+    margin-bottom: 2em;
+}
+
+.about-image {
+    background-color: white;
+    border: 1px solid #E8DFF5;
+    border-radius: 20px;
+    padding: 1.5em;
+    text-align: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+.about-text h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #65376F;
+    margin-bottom: 0.5em;
+}
+
+.about-text p {
+    margin-bottom: 1em;
+    line-height: 1.6;
+}
+.about-offerings {
+    margin-bottom: 2em;
+}
+
+.about-offerings h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #65376F;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.offerings-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1em;
+}
+
+.offerings-grid article {
+    background-color: white;
+    border: 1px solid #E8DFF5;
+    border-radius: 15px;
+    padding: 1em;
+    text-align: center;
+}
+
+.offerings-grid img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.offerings-grid a {
+    color: #65376F;
+    text-decoration: none;
+}
+
+.offerings-grid a:hover {
+    color: #963D85;
+}
+.about-values {
+    margin-bottom: 2em;
+}
+
+.about-values h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #65376F;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1em;
+}
+
+.values-grid article {
+    background-color: #F0E5F6;
+    border: 1px solid #DBB7E7;
+    border-radius: 15px;
+    padding: 1.5em;
+    text-align: center;
+}
+
+.values-grid h3 {
+    color: #65376F;
+    margin-bottom: 0.5em;
+}
+
+.values-grid p {
+    line-height: 1.5;
+}
+.about-video {
+    background-color: #F0E5F6;
+    border: 1px solid #DBB7E7;
+    border-radius: 20px;
+    padding: 2em;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.about-video h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #65376F;
+    margin-bottom: 0.5em;
+}
+
+.about-video p {
+    margin-bottom: 1em;
+}
+
+.about-video video {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    border-radius: 15px;
+}
+
+.video-credit {
+    font-size: 0.8em;
+    color: #79518F;
+    margin-top: 0.8em;
+}
+.video-credit a {
+    color: #65376F;
+}
+
+.video-credit a:hover {
+    color: #963D85;
+}
+/* Contact and FAQ Page */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr 1fr;
+    gap: 1.5em;
+    align-items: start;
+    margin-bottom: 2em;
+}
+
+.contact-form,
+.contact-info,
+.faq-section {
+    background-color: white;
+    border: 1px solid #E8DFF5;
+    border-radius: 20px;
+    padding: 1.5em;
+}
+
+.contact-layout h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #65376F;
+    margin-bottom: 0.8em;
+}
+
+.contact-layout p {
+    line-height: 1.5;
+    margin-bottom: 1em;
+}
+
+.contact-info {
+    background-color: #F0E5F6;
+}
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    color: #65376F;
+    margin-bottom: 0.5em;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.7em;
+    margin-bottom: 1em;
+    border: 1px solid #DBB7E7;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1em;
+    background-color: white;
+    color: #38264D;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    border: none;
+    font-size: 1em;
+    cursor: pointer;
+}
+.contact-info h3 {
+    color: #65376F;
+    margin-bottom: 0.5em;
+}
+
+.contact-info a {
+    color: #65376F;
+    text-decoration: none;
+    overflow-wrap: break-word;
+}
+
+.contact-info a:hover {
+    color: #963D85;
+    text-decoration: underline;
+}
+
+.contact-info ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.contact-info li {
+    margin-bottom: 0.5em;
+}
+.faq-section details {
+    background-color: #F0E5F6;
+    border: 1px solid #DBB7E7;
+    border-radius: 10px;
+    padding: 1em;
+    margin-bottom: 1em;
+}
+
+.faq-section summary {
+    color: #65376F;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.faq-section summary::after {
+    content: "+";
+    font-size: 1.4em;
+}
+
+.faq-section details[open] summary::after {
+    content: "−";
+}
+
+.faq-section summary:hover {
+    color: #963D85;
+}
+
+.faq-section p {
+    font-size: 0.9em;
+    margin-top: 0.8em;
+    margin-bottom: 0;
+}
+/* Confirmation Page */
+.confirmation {
+    background: linear-gradient(to right, #D8B9F2, #F5D9ED);
+    border-radius: 20px;
+    padding: 3em 2em;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.confirmation h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.5em;
+    font-style: italic;
+    color: #65376F;
+    margin-bottom: 0.5em;
+}
+
+.confirmation p {
+    margin-bottom: 1em;
+    line-height: 1.6;
+}
+
+.confirmation a {
+    margin: 0.5em;
+}
+.contact-form input:invalid,
+.contact-form select:invalid,
+.contact-form textarea:invalid {
+    border: 2px solid red;
+}
+
+.contact-form input:valid,
+.contact-form select:valid,
+.contact-form textarea:valid {
+    border: 2px solid green;
+}
+@media screen and (max-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shop-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .product-details {
+        grid-template-columns: 1fr;
+    }
+
+    .about-story {
+        grid-template-columns: 1fr;
+    }
+
+    .offerings-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .contact-layout {
+    grid-template-columns: 1fr;
+}
+}
+@media screen and (max-width: 600px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 2em 1em;
+        flex-direction: column;
+    }
+
+   .hero h1,
+.shop-heading h1 {
+    font-size: 1.8em;
+}
+.product-info h1 {
+    font-size: 1.8em;
+}
+
+.product-form select,
+.product-form input {
+    margin-bottom: 0.8em;
+}
+
+.product-actions button {
+    width: 100%;
+    margin-bottom: 0.5em;
+}
+
+.product-specifications th,
+.product-specifications td {
+    padding: 0.5em;
+}
+.values-grid {
+    grid-template-columns: 1fr;
+}
+
+.offerings-grid img {
+    height: 120px;
+}
+
+.offerings-grid h3 {
+    font-size: 1em;
+}
+}
